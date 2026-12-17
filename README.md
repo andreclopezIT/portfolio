@@ -8,12 +8,12 @@ Tier II help desk analyst with enterprise ticketing experience and 6+ years of h
 
 ## What I work with
 
-**Systems:** Windows 10/11, Linux, Active Directory, Microsoft 365, Citrix, virtualization
-**Networking:** TCP/IP, DNS, DHCP, VPN, LAN troubleshooting
-**Security:** RBAC, least privilege, authentication, identity and access management
-**Scripting:** PowerShell, Python (learning), command line
-**Hardware:** desktop builds and upgrades, laptop and phone component repair, diagnostics, data recovery
-**Support:** ticketing and incident management, escalation, user and group administration
+- **Systems:** Windows 10/11, Linux, Active Directory, Microsoft 365, Citrix, virtualization
+- **Networking:** TCP/IP, DNS, DHCP, VPN, LAN troubleshooting
+- **Security:** RBAC, least privilege, authentication, identity and access management
+- **Scripting:** PowerShell, Python (learning), command line
+- **Hardware:** desktop builds and upgrades, laptop and phone component repair, diagnostics, data recovery
+- **Support:** ticketing and incident management, escalation, user and group administration
 
 ## Experience highlights
 
@@ -34,5 +34,5 @@ Projects are added here as they're finished, each with a write-up, screenshots a
 
 ## Contact
 
-LinkedIn: https://www.linkedin.com/in/andrechristopherlopez/
-Email: clopezandre1@gmail.com
+- LinkedIn: https://www.linkedin.com/in/andrechristopherlopez/
+- Email: clopezandre1@gmail.com
