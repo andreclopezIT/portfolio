@@ -1,5 +1,3 @@
-# IN PROGRESS
-
 # Andre Lopez | IT Support & Systems
 
 Tier II help desk analyst with enterprise ticketing experience and 6+ years of hands-on hardware repair. I troubleshoot Windows, Apple and Android devices, support users across Active Directory, Microsoft 365 and Citrix environments, and document every ticket to resolution. Currently pursuing a B.S. in Computer Science at Western Governors University.
